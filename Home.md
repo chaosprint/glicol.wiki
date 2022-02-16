@@ -1,1 +1,1 @@
-Welcome to the glicol wiki!
+Welcome!
