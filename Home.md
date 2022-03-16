@@ -8,8 +8,24 @@ This wiki will point you where to find quick reference, and examples but will al
 
 ### Graph and node
 
-Glicol is all about node connections.
+Glicol is all about node connections. Such a connection will form a graph.
 
-### Node reference
+If you don't know graph or nodes, think of them like the synthesizer modules that form some kind of connection that makes music.
+
+When you (have the money) to buy a lot of synth modules, you (don't) have to get familiar with how each module behaves.
+
+Likewise, in Glicol, the key is to understand the behaviour of each node. That's all.
+
+### Basic connection
+
+### Reference
+
+### Syntax sugar
+
+### Beyond the basic connect: mix JavaScript
+
+### Extend the ceiling: write meta node
+
+### Node behaviour and quick reference
 
 ### Cheat sheet
