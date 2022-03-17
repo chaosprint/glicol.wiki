@@ -18,7 +18,7 @@ Likewise, in Glicol, the key is to understand the behaviour of each node. That's
 
 ## Basic connection
 
-## Reference
+## Use reference for sidechain connection
 
 ## Syntax sugar
 
