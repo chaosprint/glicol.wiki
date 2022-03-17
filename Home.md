@@ -1,4 +1,4 @@
-### Introduction
+## Introduction
 
 Glicol is a computer music that can be used in many different contexts: live coding performance, audio prototyping, and so on.
 
@@ -6,9 +6,9 @@ This wiki will assume that you are a completely beginner and will provide some i
 
 This wiki will point you where to find quick reference, and examples but will also provide these in the content or in the appendix.
 
-### Graph and node
+## Graph and node
 
-Glicol is all about node connections. Such a connection will form a graph.
+Glicol is all about node connections. Such a connection will form a graph. [This video](https://youtu.be/LFKZLXVO-Dg) can be useful to build an understanding on the concept of nodes and graph.
 
 If you don't know graph or nodes, think of them like the synthesizer modules that form some kind of connection that makes music.
 
@@ -16,16 +16,14 @@ When you play with a lot of synth modules, you just need to get familiar with ho
 
 Likewise, in Glicol, the key is to understand the behaviour of each node. That's all.
 
-### Basic connection
+## Basic connection
 
-### Reference
+## Reference
 
-### Syntax sugar
+## Syntax sugar
 
-### Beyond the basic connect: mix JavaScript
+## Beyond the basic connect: mix JavaScript
 
-### Extend the ceiling: write meta node
+## Extend the ceiling: write meta node
 
-### Node behaviour and quick reference
-
-### Cheat sheet
+## Node behaviour and quick reference
