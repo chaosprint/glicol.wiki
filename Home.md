@@ -12,7 +12,7 @@ Glicol is all about node connections. Such a connection will form a graph.
 
 If you don't know graph or nodes, think of them like the synthesizer modules that form some kind of connection that makes music.
 
-When you (have the money) to buy a lot of synth modules, you (don't) have to get familiar with how each module behaves.
+When you play with a lot of synth modules, you just need to get familiar with how each module behaves.
 
 Likewise, in Glicol, the key is to understand the behaviour of each node. That's all.
 
