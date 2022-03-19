@@ -16,7 +16,7 @@ When you play with a lot of synth modules, you just need to get familiar with ho
 
 Likewise, in Glicol, the key is to understand the behaviour of each node. That's all.
 
-## Topics in this Wiki
+## Topics (that will be covered) in this Wiki
 
 - Basic connections, understanding the node concept
 - In depth of the sequencer and the sampler
