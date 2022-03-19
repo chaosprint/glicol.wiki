@@ -6,6 +6,16 @@ This wiki will assume that you are a completely beginner and will provide some i
 
 This wiki will point you where to find quick reference, and examples but will also provide these in the content or in the appendix.
 
+## Motivation and philosophy
+
+The goal of Glicol is to make music making accessible for every one. I believe that the code has this kind of magic. 
+
+One does not need to know white keys or black keys, but still can build an intuition between numbers and sound!
+
+Yet one does not need to be a master of programming who writes hundreds of lines of code to make music.
+
+Also, live coding is a way to communicate, like score sharing. Thus, Glicol aims to balance between code simplicity and readability.
+
 ## Graph and node
 
 Glicol is all about node connections. Such a connection will form a graph. [This video](https://youtu.be/LFKZLXVO-Dg) can be useful to build an understanding on the concept of nodes and graph.
