@@ -32,4 +32,4 @@ Likewise, in Glicol, the key is to understand the behaviour of each node. That's
 - In depth of the sequencer and the sampler
 - Mix JavaScript for hacking
 - Write `meta` node
-- Contribution guide
+- Dev/contribution guide
