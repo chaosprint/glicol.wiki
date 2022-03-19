@@ -16,14 +16,10 @@ When you play with a lot of synth modules, you just need to get familiar with ho
 
 Likewise, in Glicol, the key is to understand the behaviour of each node. That's all.
 
-## Basic connection
+## Topics in this Wiki
 
-## Use reference for sidechain connection
-
-## Syntax sugar
-
-## Beyond the basic connect: mix JavaScript
-
-## Extend the ceiling: write meta node
-
-## Node behaviour and quick reference
+- Basic connections, understanding the node concept
+- In depth of the sequencer and the sampler
+- Mix JavaScript for hacking
+- Write `meta` node
+- Contribution guide
